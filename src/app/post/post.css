@@ -1,0 +1,7 @@
+img {
+    width: 144px;
+    height: 144px;
+}
+:host{
+    font-size: 28px;
+}
